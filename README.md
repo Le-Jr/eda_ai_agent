@@ -19,7 +19,7 @@ An intelligent agent powered by LangChain and OpenAI GPT-4 that performs automat
 
 1. Clone this repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Le-Jr/eda_ai_agent.git
    cd eda_agent
    ```
 
